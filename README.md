@@ -24,6 +24,11 @@ SistemaEventos/
 └── README.md
 ```
 
+## ⚙️ Pré-requisitos
+
+- Java 17+ ([Download](https://www.oracle.com/java/technologies/downloads/))
+- Nenhuma dependência externa — projeto vanilla Java
+
 ## 🏗 Arquitetura
 
 O projeto segue o padrão **MVC (Model-View-Controller)**:
@@ -34,6 +39,11 @@ O projeto segue o padrão **MVC (Model-View-Controller)**:
 | **View** | `ConsoleView` — toda interação com o terminal |
 | **Controller** | `EventoController`, `UsuarioController` — orquestra a lógica |
 | **Util** | `ArquivoUtil` — leitura/escrita do arquivo `events.data` |
+
+## 🗺 Diagrama de Classes
+
+O projeto inclui um [Diagrama de Classes completo](DiagramaDeClasses.md) 
+modelado em Mermaid, documentando as relações entre entidades, controllers e utilitários.
 
 ## ▶ Como Compilar e Executar
 
@@ -83,3 +93,5 @@ Exemplo:
 ```
 ABC12345|Show de Verão|Parque Ibirapuera|SHOW|20/06/2025 19:00|Show ao ar livre|2000|150
 ```
+
+- **Marcelo Novello** · [GitHub](https://github.com/marcelonovello) · [LinkedIn](https://www.linkedin.com/in/marcelo-novello/)
